@@ -1,0 +1,3 @@
+export const DELETETASK="DELETETASK"
+export const HANDLEADD="HANDLEADD"
+export const DONETASK="DONETASK"
